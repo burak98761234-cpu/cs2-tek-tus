@@ -1,0 +1,21 @@
+CS2 TEK TUS
+===========
+
+1. Zip'e sag tikla > "Tumunu ayikla".
+2. CS2.bat'a cift tikla.
+   - "Windows bilgisayarinizi korudu" cikarsa: "Ek bilgi" > "Yine de calistir".
+   - Yonetici izni sorarsa: "Evet".
+3. Bekle. Steam kapanip CS2 ile birlikte kendisi acilir.
+4. Oyunda F10'a bas: konsolda ayarlar gorunur. L tusu sesi acar/kapatir.
+5. Bilgisayari bir kez yeniden baslat (GPU zamanlama ayari icin).
+
+Sonraki seferler: masaustundeki CS2 kisayolu veya Ctrl+Alt+C.
+
+Neyi degistirir:
+- CS2: autoexec.cfg, video ayarlari (golge Low, CMAA2), baslatma secenekleri.
+  Not: dusman takimi sesli sohbeti kapanir, ses 0.65, HUD kucuk olur.
+- Windows: guc plani, Game DVR kapali, oyun onceligi, Nagle kapali,
+  seffaflik ve animasyonlar kapali.
+
+Eski dosyalarin yedegi: %LOCALAPPDATA%\cs2-akici\yedek
+Otomatik geri alma yok.
